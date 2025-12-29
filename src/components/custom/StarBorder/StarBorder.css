@@ -1,0 +1,54 @@
+.star-border-container {
+    position: relative;
+    display: inline-block;
+    overflow: hidden;
+    /* background: #222;  */
+    /* Adjust based on preferred card background */
+    z-index: 0;
+    border-radius: inherit;
+    /* Inherit border radius from parent */
+}
+
+.star-border-element {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 300%;
+    height: 300%;
+    background: conic-gradient(transparent,
+            transparent,
+            transparent,
+            var(--star-border-color));
+    animation: rotate var(--star-border-speed) linear infinite;
+    transform: translate(-50%, -50%);
+    z-index: -1;
+    border-radius: inherit;
+}
+
+.star-border-container::before {
+    content: '';
+    position: absolute;
+    inset: 1px;
+    /* The border width */
+    background: inherit;
+    /*  Use the background of the container, effectively creating the 'hole' */
+    border-radius: inherit;
+    z-index: -1;
+}
+
+@keyframes rotate {
+    from {
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+
+    to {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+}
+
+.star-border-content {
+    position: relative;
+    z-index: 1;
+    height: 100%;
+    width: 100%;
+}
