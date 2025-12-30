@@ -1,4 +1,3 @@
-import React from 'react';
 import { motion } from 'framer-motion';
 
 
@@ -6,13 +5,13 @@ const About = () => {
 
 
     return (
-        <div className="px-4 md:px-8 pt-10 pb-2 md:pt-16 md:pb-2 max-w-7xl mx-auto w-full">
-            <div className="flex flex-col items-center text-center space-y-4 md:space-y-6">
+        <div className="px-3 md:px-8 pt-6 pb-2 md:pt-16 md:pb-2 max-w-7xl mx-auto w-full">
+            <div className="flex flex-col items-center text-center space-y-3 md:space-y-6">
                 <motion.h2
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
-                    className="text-3xl md:text-5xl font-bold text-gray-900 dark:text-white"
+                    className="text-2xl md:text-5xl font-bold text-gray-900 dark:text-white"
                 >
                     About <span className="text-primary">Me</span>
                 </motion.h2>
@@ -29,10 +28,10 @@ const About = () => {
                     Strong interest in software development and information technology, with solid skills in <br className="hidden md:block" />
                     programming, web application development, and information system management.
                 </motion.p>
-                <div className="flex flex-wrap gap-4 justify-center mt-4">
-                    <span className="px-4 py-2 bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 rounded-full font-medium text-sm">Problem Solver</span>
-                    <span className="px-4 py-2 bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 rounded-full font-medium text-sm">Creative Thinker</span>
-                    <span className="px-4 py-2 bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 rounded-full font-medium text-sm">Fast Learner</span>
+                <div className="flex flex-wrap gap-2 md:gap-4 justify-center mt-3 md:mt-4">
+                    <span className="px-3 py-1.5 md:px-4 md:py-2 bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 rounded-full font-medium text-xs md:text-sm">Problem Solver</span>
+                    <span className="px-3 py-1.5 md:px-4 md:py-2 bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 rounded-full font-medium text-xs md:text-sm">Creative Thinker</span>
+                    <span className="px-3 py-1.5 md:px-4 md:py-2 bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 rounded-full font-medium text-xs md:text-sm">Fast Learner</span>
                 </div>
             </div>
         </div>

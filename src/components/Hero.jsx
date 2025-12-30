@@ -1,6 +1,5 @@
-import React from 'react';
 import { motion } from 'framer-motion';
-import DecryptedText from './reactbits/DecryptedText/DecryptedText';
+import Typewriter from './Typewriter';
 import RotatingText from './reactbits/RotatingText/RotatingText';
 import Magnet from './reactbits/Magnet/Magnet';
 
@@ -8,10 +7,10 @@ import { SiGithub, SiInstagram, SiWhatsapp, SiFacebook } from "react-icons/si";
 
 const Hero = () => {
     const socialLinks = [
-        { icon: <SiGithub />, url: 'https://github.com/', label: 'GitHub', color: 'hover:text-gray-900 dark:hover:text-white' },
-        { icon: <SiInstagram />, url: 'https://instagram.com/', label: 'Instagram', color: 'hover:text-pink-500' },
-        { icon: <SiWhatsapp />, url: 'https://wa.me/', label: 'WhatsApp', color: 'hover:text-green-500' },
-        { icon: <SiFacebook />, url: 'https://facebook.com/', label: 'Facebook', color: 'hover:text-blue-600' },
+        { icon: <SiGithub />, url: 'https://github.com/nearmeoi', label: 'GitHub', color: 'hover:text-gray-900 dark:hover:text-white' },
+        { icon: <SiInstagram />, url: 'https://instagram.com/nearmeoi', label: 'Instagram', color: 'hover:text-pink-500' },
+        { icon: <SiWhatsapp />, url: 'https://wa.me/6289517153324', label: 'WhatsApp', color: 'hover:text-green-500' },
+        { icon: <SiFacebook />, url: 'https://facebook.com/ezzpezee', label: 'Facebook', color: 'hover:text-blue-600' },
     ];
 
     return (
@@ -49,11 +48,12 @@ const Hero = () => {
             <div className="flex flex-col gap-4 md:gap-6 items-center justify-center max-w-3xl">
                 <div className="flex flex-col gap-2 items-center">
                     <div className="text-3xl md:text-5xl font-extrabold leading-tight tracking-tight text-gray-900 dark:text-white flex flex-wrap items-center justify-center gap-2">
-                        <DecryptedText
-                            text="Hi! I'm Akmal"
-                            speed={50}
-                            maxIterations={20}
-                            characters="ABCD1234!@#$"
+                        <Typewriter
+                            prefix="Hi, I'm "
+                            names={["Akmal", "Al", "Faizal", "Akmal Al Faizal"]}
+                            typingSpeed={80}
+                            deletingSpeed={40}
+                            pauseTime={1500}
                             className="text-gray-900 dark:text-white"
                         />
                     </div>

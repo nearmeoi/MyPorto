@@ -1,4 +1,3 @@
-import React from 'react';
 import { motion } from 'framer-motion';
 
 const ScrollReveal = ({
@@ -13,7 +12,7 @@ const ScrollReveal = ({
         <motion.div
             initial={{ opacity: 0, y: y, rotate: rotation }}
             whileInView={{ opacity: 1, y: 0, rotate: 0 }}
-            viewport={{ once: true, margin: "-50px" }}
+            viewport={{ once: false, margin: "-50px" }}
             transition={{
                 duration: duration,
                 delay: delay,

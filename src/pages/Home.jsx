@@ -3,6 +3,7 @@ import Hero from '../components/Hero';
 
 import TechStack from '../components/TechStack';
 import Projects from '../components/Projects';
+import Comments from '../components/Comments';
 import StickyCTA from '../components/StickyCTA';
 import About from '../components/About';
 import Contact from '../pages/Contact'; // Using the page component as a section
@@ -10,6 +11,7 @@ import Particles from '../components/reactbits/Particles/Particles';
 
 import { useTheme } from '../context/ThemeContext';
 import { useEffect } from 'react';
+import ScrollReveal from '../components/reactbits/ScrollReveal/ScrollReveal';
 
 function Home() {
     const { isDark } = useTheme();
@@ -25,10 +27,10 @@ function Home() {
         <Layout>
             <div className="fixed inset-0 z-[0] pointer-events-none">
                 <Particles
-                    particleCount={70}
+                    particleCount={40}
                     particleColor={isDark ? "#ffffff" : "#000000"}
                     speed={0.3}
-                    size={2}
+                    size={1.5}
                     className="opacity-20 dark:opacity-40"
                 />
             </div>
@@ -38,23 +40,33 @@ function Home() {
                     <Hero />
                 </section>
 
-
-
                 <section id="about">
-                    <About />
+                    <ScrollReveal>
+                        <About />
+                    </ScrollReveal>
                 </section>
 
                 <section id="tech">
-                    <TechStack />
+                    <ScrollReveal>
+                        <TechStack />
+                    </ScrollReveal>
                 </section>
 
                 <section id="projects">
                     <Projects />
                 </section>
 
+                <section id="comments">
+                    <ScrollReveal>
+                        <Comments />
+                    </ScrollReveal>
+                </section>
+
                 <section id="contact">
-                    <Contact />
-                    <StickyCTA />
+                    <ScrollReveal>
+                        <Contact />
+                        <StickyCTA />
+                    </ScrollReveal>
                 </section>
             </div>
         </Layout>

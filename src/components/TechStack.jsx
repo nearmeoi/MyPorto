@@ -1,4 +1,3 @@
-import React from 'react';
 import ScrollReveal from './reactbits/ScrollReveal/ScrollReveal';
 import LogoMarquee from './reactbits/LogoMarquee/LogoMarquee';
 import { SiJavascript, SiReact, SiTypescript, SiTailwindcss, SiNodedotjs, SiGit, SiNextdotjs, SiAndroid, SiFigma, SiFirebase, SiPython, SiDocker, SiPostgresql, SiMongodb, SiVuedotjs, SiFlutter, SiPhp, SiLaravel } from "react-icons/si";
